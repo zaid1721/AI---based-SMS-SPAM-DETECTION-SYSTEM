@@ -1,5 +1,5 @@
-SpamShield AI – Explainable Multilingual SMS Spam Detection System
-Python, Flask, Scikit-Learn, NLP, NLTK, TF-IDF, LangDetect, Google Translate
+**SpamShield AI – Explainable Multilingual SMS Spam Detection System
+**
 
 Developed a multilingual SMS spam detection web application capable of classifying messages in English, Hindi, Tamil, and multiple other languages using Machine Learning and NLP techniques.
 
